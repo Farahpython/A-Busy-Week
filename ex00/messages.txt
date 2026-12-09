@@ -1,0 +1,25 @@
+MESSAGE 1
+- Tool used: Claude ai (free version)
+- Original prompt: write me an email for my boss
+- Result: AI asked for more context such as the occasion, the boss's name, and email's tone.
+- Improved prompt: I'm a project manager at a lamps and light fittings manufacturer company called Lumio. My company will be moving its headquarters to the planet Magrathea. I have decided to follow, and i will be moving in 5 weeks. I want to write a polite email to my boss Marek to ask how Lumio's move to Magrathea will work (exact date and time, what everyone has to prepare, what is covered).
+- Result: AI wrote a polite email to the boss and listed all the details needed to be clarified.
+- What made the difference: giving AI the context it requested.
+
+
+MESSAGE 2
+- Tool used: Claude ai (free version)
+- Original prompt: dinner idea
+- Result: AI suggested a pasta reciepe and a few instructions to prepare it.
+- Improved prompt: Suggest a dinner idea for 4 people, including 2 children, that is quick to make between two moving boxes.
+- Result: AI suggested the quick reciepe with its needed kitchenware, more detailed instructions, and reciepe adjusments for very young children. 
+- What made the difference: giving AI number of people, number of children, and current status.
+
+
+MESSAGE 3
+- Tool used: Claude ai (free version)
+- Original prompt: explain pensions
+- Result: AI gave a full definition of pension, types of pensions, and explained two of them in detail. AI also mentioned benefits and limitations of pensions, countries different rules, and suggested getting qualified help if needed.
+- Improved prompt: How do i explain pensions to my 9 y/o who is asking me why their grandmother doesn't work any more?
+- Result: AI also gave a full description of pensions but used simpler terms that is easier to understand for children, as well as a suggestion to use a jar of coins or buttons to make it concrete.
+- What made the difference: clarify to whom pension is being explained.
